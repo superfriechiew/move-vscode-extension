@@ -1,0 +1,182 @@
+SOURCE_FILE@0..259
+  MODULE@0..259
+    MODULE_KW@0..6 "module"
+    WHITESPACE@6..7 " "
+    VALUE_ADDRESS@7..10
+      INT_NUMBER@7..10 "0x1"
+    COLON_COLON@10..12 "::"
+    NAME@12..33
+      IDENT@12..33 "invalid_use_in_module"
+    WHITESPACE@33..34 " "
+    L_CURLY@34..35 "{"
+    WHITESPACE@35..40 "\n    "
+    USE_STMT@40..43
+      USE_KW@40..43 "use"
+    WHITESPACE@43..44 " "
+    USE_STMT@44..70
+      USE_KW@44..47 "use"
+      WHITESPACE@47..48 " "
+      USE_SPECK@48..69
+        PATH@48..59
+          PATH@48..51
+            PATH_SEGMENT@48..51
+              NAME_REF@48..51
+                IDENT@48..51 "std"
+          COLON_COLON@51..53 "::"
+          PATH_SEGMENT@53..59
+            NAME_REF@53..59
+              IDENT@53..59 "string"
+        COLON_COLON@59..61 "::"
+        USE_GROUP@61..69
+          L_CURLY@61..62 "{"
+          USE_SPECK@62..66
+            PATH@62..66
+              PATH_SEGMENT@62..66
+                NAME_REF@62..66
+                  IDENT@62..66 "Self"
+          COMMA@66..67 ","
+          WHITESPACE@67..68 " "
+          R_CURLY@68..69 "}"
+      SEMICOLON@69..70 ";"
+    WHITESPACE@70..75 "\n    "
+    USE_STMT@75..81
+      USE_KW@75..78 "use"
+      WHITESPACE@78..79 " "
+      ERROR@79..80
+        STAR@79..80 "*"
+      SEMICOLON@80..81 ";"
+    WHITESPACE@81..86 "\n    "
+    USE_STMT@86..89
+      USE_KW@86..89 "use"
+    WHITESPACE@89..94 "\n    "
+    USE_STMT@94..103
+      USE_KW@94..97 "use"
+      WHITESPACE@97..98 " "
+      USE_SPECK@98..103
+        PATH@98..103
+          PATH@98..101
+            PATH_SEGMENT@98..101
+              NAME_REF@98..101
+                IDENT@98..101 "std"
+          COLON_COLON@101..103 "::"
+    WHITESPACE@103..108 "\n    "
+    USE_STMT@108..118
+      USE_KW@108..111 "use"
+      WHITESPACE@111..112 " "
+      USE_SPECK@112..117
+        PATH@112..117
+          PATH@112..115
+            PATH_SEGMENT@112..115
+              NAME_REF@112..115
+                IDENT@112..115 "std"
+          COLON_COLON@115..117 "::"
+      SEMICOLON@117..118 ";"
+    WHITESPACE@118..123 "\n    "
+    USE_STMT@123..140
+      USE_KW@123..126 "use"
+      WHITESPACE@126..127 " "
+      USE_SPECK@127..140
+        PATH@127..140
+          PATH@127..138
+            PATH@127..130
+              PATH_SEGMENT@127..130
+                NAME_REF@127..130
+                  IDENT@127..130 "std"
+            COLON_COLON@130..132 "::"
+            PATH_SEGMENT@132..138
+              NAME_REF@132..138
+                IDENT@132..138 "string"
+          COLON_COLON@138..140 "::"
+    WHITESPACE@140..145 "\n    "
+    USE_STMT@145..164
+      USE_KW@145..148 "use"
+      WHITESPACE@148..149 " "
+      USE_SPECK@149..164
+        PATH@149..160
+          PATH@149..152
+            PATH_SEGMENT@149..152
+              NAME_REF@149..152
+                IDENT@149..152 "std"
+          COLON_COLON@152..154 "::"
+          PATH_SEGMENT@154..160
+            NAME_REF@154..160
+              IDENT@154..160 "string"
+        COLON_COLON@160..162 "::"
+        USE_GROUP@162..164
+          L_CURLY@162..163 "{"
+          R_CURLY@163..164 "}"
+    WHITESPACE@164..169 "\n    "
+    USE_STMT@169..191
+      USE_KW@169..172 "use"
+      WHITESPACE@172..173 " "
+      USE_SPECK@173..191
+        PATH@173..184
+          PATH@173..176
+            PATH_SEGMENT@173..176
+              NAME_REF@173..176
+                IDENT@173..176 "std"
+          COLON_COLON@176..178 "::"
+          PATH_SEGMENT@178..184
+            NAME_REF@178..184
+              IDENT@178..184 "string"
+        COLON_COLON@184..186 "::"
+        USE_GROUP@186..191
+          L_CURLY@186..187 "{"
+          USE_SPECK@187..190
+            PATH@187..190
+              PATH@187..188
+                PATH_SEGMENT@187..188
+                  NAME_REF@187..188
+                    IDENT@187..188 "a"
+              COLON_COLON@188..190 "::"
+          R_CURLY@190..191 "}"
+    WHITESPACE@191..196 "\n    "
+    USE_STMT@196..227
+      USE_KW@196..199 "use"
+      WHITESPACE@199..200 " "
+      USE_SPECK@200..226
+        PATH@200..211
+          PATH@200..203
+            PATH_SEGMENT@200..203
+              NAME_REF@200..203
+                IDENT@200..203 "std"
+          COLON_COLON@203..205 "::"
+          PATH_SEGMENT@205..211
+            NAME_REF@205..211
+              IDENT@205..211 "string"
+        COLON_COLON@211..213 "::"
+        USE_GROUP@213..226
+          L_CURLY@213..214 "{"
+          ERROR@214..218
+            SPEC_KW@214..218 "spec"
+          COMMA@218..219 ","
+          WHITESPACE@219..220 " "
+          USE_SPECK@220..225
+            PATH@220..225
+              PATH_SEGMENT@220..225
+                NAME_REF@220..225
+                  IDENT@220..225 "ident"
+          R_CURLY@225..226 "}"
+      SEMICOLON@226..227 ";"
+    WHITESPACE@227..232 "\n    "
+    USE_STMT@232..257
+      USE_KW@232..235 "use"
+      WHITESPACE@235..236 " "
+      USE_SPECK@236..257
+        PATH@236..247
+          PATH@236..239
+            PATH_SEGMENT@236..239
+              NAME_REF@236..239
+                IDENT@236..239 "std"
+          COLON_COLON@239..241 "::"
+          PATH_SEGMENT@241..247
+            NAME_REF@241..247
+              IDENT@241..247 "string"
+        COLON_COLON@247..249 "::"
+        USE_GROUP@249..257
+          L_CURLY@249..250 "{"
+          ERROR@250..256
+            BYTE_STRING@250..256 "b\"123\""
+          R_CURLY@256..257 "}"
+    WHITESPACE@257..258 "\n"
+    R_CURLY@258..259 "}"

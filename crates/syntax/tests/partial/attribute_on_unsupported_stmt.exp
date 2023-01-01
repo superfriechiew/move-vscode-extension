@@ -1,0 +1,7 @@
+module 0x1::free_attribute {
+    fun main() {
+        #[test_only]
+      //^^^^^^^^^^^^ attributes on statements are not allowed
+        let a = 1;
+    }
+}

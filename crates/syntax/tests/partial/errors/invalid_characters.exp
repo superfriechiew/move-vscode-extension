@@ -1,0 +1,7 @@
+керкер
+//< unexpected ident 'к'
+//^^ unexpected ident 'е'
+  //^^ unexpected ident 'р'
+    //^^ unexpected ident 'к'
+      //^^ unexpected ident 'е'
+        //^^ unexpected ident 'р'

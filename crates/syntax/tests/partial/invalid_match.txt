@@ -1,0 +1,112 @@
+SOURCE_FILE@0..186
+  MODULE@0..185
+    MODULE_KW@0..6 "module"
+    WHITESPACE@6..7 " "
+    VALUE_ADDRESS@7..10
+      INT_NUMBER@7..10 "0x1"
+    COLON_COLON@10..12 "::"
+    NAME@12..25
+      IDENT@12..25 "invalid_match"
+    WHITESPACE@25..26 " "
+    L_CURLY@26..27 "{"
+    WHITESPACE@27..32 "\n    "
+    FUN@32..104
+      FUN_KW@32..35 "fun"
+      WHITESPACE@35..36 " "
+      NAME@36..40
+        IDENT@36..40 "call"
+      PARAM_LIST@40..50
+        L_PAREN@40..41 "("
+        PARAM@41..49
+          IDENT_PAT@41..42
+            NAME@41..42
+              IDENT@41..42 "s"
+          COLON@42..43 ":"
+          WHITESPACE@43..44 " "
+          PATH_TYPE@44..49
+            PATH@44..49
+              PATH_SEGMENT@44..49
+                NAME_REF@44..49
+                  IDENT@44..49 "Enum0"
+        R_PAREN@49..50 ")"
+      WHITESPACE@50..51 " "
+      BLOCK_EXPR@51..104
+        L_CURLY@51..52 "{"
+        WHITESPACE@52..61 "\n        "
+        MATCH_EXPR@61..98
+          MATCH_KW@61..66 "match"
+          WHITESPACE@66..67 " "
+          L_PAREN@67..68 "("
+          PATH_EXPR@68..69
+            PATH@68..69
+              PATH_SEGMENT@68..69
+                NAME_REF@68..69
+                  IDENT@68..69 "s"
+          R_PAREN@69..70 ")"
+          WHITESPACE@70..71 " "
+          MATCH_ARM_LIST@71..98
+            L_CURLY@71..72 "{"
+            WHITESPACE@72..85 "\n            "
+            PAREN_PAT@85..88
+              L_PAREN@85..86 "("
+              LITERAL_PAT@86..87
+                LITERAL@86..87
+                  INT_NUMBER@86..87 "1"
+              R_PAREN@87..88 ")"
+            WHITESPACE@88..97 "\n        "
+            R_CURLY@97..98 "}"
+        WHITESPACE@98..103 "\n    "
+        R_CURLY@103..104 "}"
+    WHITESPACE@104..110 "\n\n    "
+    FUN@110..183
+      FUN_KW@110..113 "fun"
+      WHITESPACE@113..114 " "
+      NAME@114..118
+        IDENT@114..118 "main"
+      PARAM_LIST@118..128
+        L_PAREN@118..119 "("
+        PARAM@119..127
+          IDENT_PAT@119..120
+            NAME@119..120
+              IDENT@119..120 "s"
+          COLON@120..121 ":"
+          WHITESPACE@121..122 " "
+          PATH_TYPE@122..127
+            PATH@122..127
+              PATH_SEGMENT@122..127
+                NAME_REF@122..127
+                  IDENT@122..127 "Enum0"
+        R_PAREN@127..128 ")"
+      WHITESPACE@128..129 " "
+      BLOCK_EXPR@129..183
+        L_CURLY@129..130 "{"
+        WHITESPACE@130..139 "\n        "
+        MATCH_EXPR@139..177
+          MATCH_KW@139..144 "match"
+          WHITESPACE@144..145 " "
+          L_PAREN@145..146 "("
+          PATH_EXPR@146..147
+            PATH@146..147
+              PATH_SEGMENT@146..147
+                NAME_REF@146..147
+                  IDENT@146..147 "s"
+          R_PAREN@147..148 ")"
+          WHITESPACE@148..149 " "
+          MATCH_ARM_LIST@149..177
+            L_CURLY@149..150 "{"
+            WHITESPACE@150..163 "\n            "
+            PAREN_PAT@163..166
+              L_PAREN@163..164 "("
+              LITERAL_PAT@164..165
+                LITERAL@164..165
+                  INT_NUMBER@164..165 "1"
+              R_PAREN@165..166 ")"
+            ERROR@166..167
+              SEMICOLON@166..167 ";"
+            WHITESPACE@167..176 "\n        "
+            R_CURLY@176..177 "}"
+        WHITESPACE@177..182 "\n    "
+        R_CURLY@182..183 "}"
+    WHITESPACE@183..184 "\n"
+    R_CURLY@184..185 "}"
+  WHITESPACE@185..186 "\n"

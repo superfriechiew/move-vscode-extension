@@ -1,0 +1,197 @@
+SOURCE_FILE@0..418
+  MODULE_SPEC@0..417
+    SPEC_KW@0..4 "spec"
+    WHITESPACE@4..5 " "
+    PATH@5..22
+      PATH@5..11
+        PATH_SEGMENT@5..11
+          NAME_REF@5..11
+            IDENT@5..11 "sender"
+      COLON_COLON@11..13 "::"
+      PATH_SEGMENT@13..22
+        NAME_REF@13..22
+          IDENT@13..22 "my_module"
+    WHITESPACE@22..23 " "
+    L_CURLY@23..24 "{"
+    WHITESPACE@24..29 "\n    "
+    ITEM_SPEC@29..79
+      SPEC_KW@29..33 "spec"
+      WHITESPACE@33..34 " "
+      ITEM_SPEC_REF@34..48
+        NAME_REF@34..48
+          IDENT@34..48 "create_address"
+      WHITESPACE@48..49 " "
+      BLOCK_EXPR@49..79
+        L_CURLY@49..50 "{"
+        WHITESPACE@50..59 "\n        "
+        PRAGMA_STMT@59..73
+          PRAGMA_KW@59..65 "pragma"
+          WHITESPACE@65..66 " "
+          PRAGMA_ATTR_ITEM@66..72
+            IDENT@66..72 "opaque"
+          SEMICOLON@72..73 ";"
+        WHITESPACE@73..78 "\n    "
+        R_CURLY@78..79 "}"
+    WHITESPACE@79..85 "\n\n    "
+    SPEC_FUN@85..201
+      SPEC_KW@85..89 "spec"
+      WHITESPACE@89..90 " "
+      FUN_KW@90..93 "fun"
+      WHITESPACE@93..94 " "
+      NAME@94..115
+        IDENT@94..115 "spec_now_microseconds"
+      PARAM_LIST@115..117
+        L_PAREN@115..116 "("
+        R_PAREN@116..117 ")"
+      RET_TYPE@117..122
+        COLON@117..118 ":"
+        WHITESPACE@118..119 " "
+        PATH_TYPE@119..122
+          PATH@119..122
+            PATH_SEGMENT@119..122
+              NAME_REF@119..122
+                IDENT@119..122 "u64"
+      WHITESPACE@122..123 " "
+      BLOCK_EXPR@123..201
+        L_CURLY@123..124 "{"
+        WHITESPACE@124..133 "\n        "
+        DOT_EXPR@133..195
+          CALL_EXPR@133..182
+            PATH_EXPR@133..164
+              PATH@133..164
+                PATH_SEGMENT@133..164
+                  NAME_REF@133..139
+                    IDENT@133..139 "global"
+                  TYPE_ARG_LIST@139..164
+                    L_ANGLE@139..140 "<"
+                    TYPE_ARG@140..163
+                      PATH_TYPE@140..163
+                        PATH@140..163
+                          PATH_SEGMENT@140..163
+                            NAME_REF@140..163
+                              IDENT@140..163 "CurrentTimeMicroseconds"
+                    R_ANGLE@163..164 ">"
+            VALUE_ARG_LIST@164..182
+              L_PAREN@164..165 "("
+              VALUE_ARG@165..181
+                LITERAL@165..181
+                  ADDRESS_LIT@165..181
+                    AT@165..166 "@"
+                    NAMED_ADDRESS@166..181
+                      IDENT@166..181 "aptos_framework"
+              R_PAREN@181..182 ")"
+          DOT@182..183 "."
+          NAME_REF@183..195
+            IDENT@183..195 "microseconds"
+        WHITESPACE@195..200 "\n    "
+        R_CURLY@200..201 "}"
+    WHITESPACE@201..207 "\n\n    "
+    SCHEMA@207..304
+      SPEC_KW@207..211 "spec"
+      WHITESPACE@211..212 " "
+      SCHEMA_KW@212..218 "schema"
+      WHITESPACE@218..219 " "
+      NAME@219..237
+        IDENT@219..237 "AbortsIfNotGenesis"
+      WHITESPACE@237..238 " "
+      BLOCK_EXPR@238..304
+        L_CURLY@238..239 "{"
+        WHITESPACE@239..248 "\n        "
+        ABORTS_IF_STMT@248..298
+          ABORTS_IF_KW@248..257 "aborts_if"
+          WHITESPACE@257..258 " "
+          BANG_EXPR@258..271
+            BANG@258..259 "!"
+            CALL_EXPR@259..271
+              PATH_EXPR@259..269
+                PATH@259..269
+                  PATH_SEGMENT@259..269
+                    NAME_REF@259..269
+                      IDENT@259..269 "is_genesis"
+              VALUE_ARG_LIST@269..271
+                L_PAREN@269..270 "("
+                R_PAREN@270..271 ")"
+          WHITESPACE@271..272 " "
+          ABORTS_IF_WITH@272..297
+            WITH_KW@272..276 "with"
+            WHITESPACE@276..277 " "
+            PATH_EXPR@277..297
+              PATH@277..297
+                PATH@277..282
+                  PATH_SEGMENT@277..282
+                    NAME_REF@277..282
+                      IDENT@277..282 "error"
+                COLON_COLON@282..284 "::"
+                PATH_SEGMENT@284..297
+                  NAME_REF@284..297
+                    IDENT@284..297 "INVALID_STATE"
+          SEMICOLON@297..298 ";"
+        WHITESPACE@298..303 "\n    "
+        R_CURLY@303..304 "}"
+    WHITESPACE@304..310 "\n\n    "
+    ITEM_SPEC@310..362
+      SPEC_KW@310..314 "spec"
+      WHITESPACE@314..315 " "
+      ITEM_SPEC_REF@315..335
+        NAME_REF@315..335
+          IDENT@315..335 "write_to_event_store"
+      ITEM_SPEC_TYPE_PARAM_LIST@335..352
+        L_ANGLE@335..336 "<"
+        ITEM_SPEC_TYPE_PARAM@336..351
+          NAME_REF@336..337
+            IDENT@336..337 "T"
+          COLON@337..338 ":"
+          WHITESPACE@338..339 " "
+          ABILITY_BOUND_LIST@339..351
+            ABILITY@339..343
+              IDENT@339..343 "drop"
+            WHITESPACE@343..344 " "
+            PLUS@344..345 "+"
+            WHITESPACE@345..346 " "
+            ABILITY@346..351
+              IDENT@346..351 "store"
+        R_ANGLE@351..352 ">"
+      ITEM_SPEC_PARAM_LIST@352..354
+        L_PAREN@352..353 "("
+        R_PAREN@353..354 ")"
+      WHITESPACE@354..355 " "
+      BLOCK_EXPR@355..362
+        L_CURLY@355..356 "{"
+        WHITESPACE@356..361 "\n    "
+        R_CURLY@361..362 "}"
+    WHITESPACE@362..368 "\n\n    "
+    SPEC_FUN@368..415
+      SPEC_KW@368..372 "spec"
+      WHITESPACE@372..373 " "
+      NATIVE_KW@373..379 "native"
+      WHITESPACE@379..380 " "
+      FUN_KW@380..383 "fun"
+      WHITESPACE@383..384 " "
+      NAME@384..397
+        IDENT@384..397 "is_txn_signer"
+      PARAM_LIST@397..408
+        L_PAREN@397..398 "("
+        PARAM@398..407
+          IDENT_PAT@398..399
+            NAME@398..399
+              IDENT@398..399 "s"
+          COLON@399..400 ":"
+          WHITESPACE@400..401 " "
+          PATH_TYPE@401..407
+            PATH@401..407
+              PATH_SEGMENT@401..407
+                NAME_REF@401..407
+                  IDENT@401..407 "signer"
+        R_PAREN@407..408 ")"
+      RET_TYPE@408..414
+        COLON@408..409 ":"
+        WHITESPACE@409..410 " "
+        PATH_TYPE@410..414
+          PATH@410..414
+            PATH_SEGMENT@410..414
+              NAME_REF@410..414
+                IDENT@410..414 "bool"
+      SEMICOLON@414..415 ";"
+    WHITESPACE@415..416 "\n"
+    R_CURLY@416..417 "}"
+  WHITESPACE@417..418 "\n"

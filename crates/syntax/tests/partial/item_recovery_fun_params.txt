@@ -1,0 +1,85 @@
+SOURCE_FILE@0..90
+  MODULE@0..89
+    MODULE_KW@0..6 "module"
+    WHITESPACE@6..7 " "
+    VALUE_ADDRESS@7..10
+      INT_NUMBER@7..10 "0x1"
+    COLON_COLON@10..12 "::"
+    NAME@12..36
+      IDENT@12..36 "item_recovery_fun_params"
+    WHITESPACE@36..37 " "
+    L_CURLY@37..38 "{"
+    WHITESPACE@38..43 "\n    "
+    FUN@43..87
+      FUN_KW@43..46 "fun"
+      WHITESPACE@46..47 " "
+      NAME@47..51
+        IDENT@47..51 "main"
+      PARAM_LIST@51..84
+        L_PAREN@51..52 "("
+        PARAM@52..53
+          IDENT_PAT@52..53
+            NAME@52..53
+              IDENT@52..53 "a"
+        COMMA@53..54 ","
+        WHITESPACE@54..55 " "
+        PARAM@55..56
+          IDENT_PAT@55..56
+            NAME@55..56
+              IDENT@55..56 "b"
+        COMMA@56..57 ","
+        WHITESPACE@57..58 " "
+        PARAM@58..60
+          IDENT_PAT@58..59
+            NAME@58..59
+              IDENT@58..59 "b"
+          COLON@59..60 ":"
+        COMMA@60..61 ","
+        PARAM@61..61
+        COMMA@61..62 ","
+        WHITESPACE@62..63 " "
+        PARAM@63..64
+          IDENT_PAT@63..64
+            NAME@63..64
+              IDENT@63..64 "c"
+        PARAM@64..66
+          ERROR@64..66
+            COLON_COLON@64..66 "::"
+        COMMA@66..67 ","
+        WHITESPACE@67..68 " "
+        PARAM@68..73
+          IDENT_PAT@68..69
+            NAME@68..69
+              IDENT@68..69 "d"
+          COLON@69..70 ":"
+          WHITESPACE@70..71 " "
+          PATH_TYPE@71..73
+            PATH@71..73
+              PATH_SEGMENT@71..73
+                NAME_REF@71..73
+                  IDENT@71..73 "u8"
+        PARAM@73..76
+          ERROR@73..74
+            PLUS@73..74 "+"
+          IDENT@74..76 "u8"
+        COMMA@76..77 ","
+        WHITESPACE@77..78 " "
+        PARAM@78..83
+          IDENT_PAT@78..79
+            NAME@78..79
+              IDENT@78..79 "e"
+          COLON@79..80 ":"
+          WHITESPACE@80..81 " "
+          PATH_TYPE@81..83
+            PATH@81..83
+              PATH_SEGMENT@81..83
+                NAME_REF@81..83
+                  IDENT@81..83 "u8"
+        R_PAREN@83..84 ")"
+      WHITESPACE@84..85 " "
+      BLOCK_EXPR@85..87
+        L_CURLY@85..86 "{"
+        R_CURLY@86..87 "}"
+    WHITESPACE@87..88 "\n"
+    R_CURLY@88..89 "}"
+  WHITESPACE@89..90 "\n"

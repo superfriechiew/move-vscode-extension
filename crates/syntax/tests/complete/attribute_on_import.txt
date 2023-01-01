@@ -1,0 +1,40 @@
+SOURCE_FILE@0..64
+  MODULE@0..63
+    MODULE_KW@0..6 "module"
+    WHITESPACE@6..7 " "
+    VALUE_ADDRESS@7..10
+      INT_NUMBER@7..10 "0x1"
+    COLON_COLON@10..12 "::"
+    NAME@12..31
+      IDENT@12..31 "attribute_on_import"
+    WHITESPACE@31..32 " "
+    L_CURLY@32..33 "{"
+    WHITESPACE@33..38 "\n    "
+    USE_STMT@38..61
+      ATTR@38..45
+        POUND@38..39 "#"
+        L_BRACK@39..40 "["
+        ATTR_ITEM@40..44
+          PATH@40..44
+            PATH_SEGMENT@40..44
+              NAME_REF@40..44
+                IDENT@40..44 "test"
+        R_BRACK@44..45 "]"
+      WHITESPACE@45..50 "\n    "
+      USE_KW@50..53 "use"
+      WHITESPACE@53..54 " "
+      USE_SPECK@54..60
+        PATH@54..60
+          PATH@54..57
+            PATH_SEGMENT@54..57
+              PATH_ADDRESS@54..57
+                VALUE_ADDRESS@54..57
+                  INT_NUMBER@54..57 "0x1"
+          COLON_COLON@57..59 "::"
+          PATH_SEGMENT@59..60
+            NAME_REF@59..60
+              IDENT@59..60 "M"
+      SEMICOLON@60..61 ";"
+    WHITESPACE@61..62 "\n"
+    R_CURLY@62..63 "}"
+  WHITESPACE@63..64 "\n"

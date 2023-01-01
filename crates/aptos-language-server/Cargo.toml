@@ -1,0 +1,66 @@
+[package]
+name = "aptos-language-server"
+version = "0.1.0"
+rust-version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "aptos-language-server"
+path = "src/bin/main.rs"
+
+[dependencies]
+lsp-types = { workspace = true }
+line-index = { workspace = true }
+crossbeam-channel = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true, features = ["preserve_order", "unbounded_depth"] }
+anyhow = { workspace = true }
+tracing-tree.workspace = true
+salsa.workspace = true
+camino.workspace = true
+
+lsp-server = "0.7.8"
+num_cpus = "1.16.0"
+parking_lot = "0.12.1"
+serde_derive = "1.0.217"
+shellexpand = "3.1.1"
+strip-ansi-escapes = "0.2.1"
+duration-string = "0.5.2"
+
+semver = "1.0.26"
+pathsearch = "0.2.0"
+which = { version = "8.0.0", features = ["real-sys"] }
+regex.workspace = true
+
+codespan-reporting = { workspace = true }
+
+tracing = { workspace = true }
+tracing-subscriber = { workspace = true }
+clap = { workspace = true }
+
+stdx = { workspace = true }
+vfs = { workspace = true }
+vfs-notify = { workspace = true }
+paths = { workspace = true }
+
+stdext = { path = "../stdext" }
+base-db = { path = "../base-db" }
+syntax = { path = "../syntax" }
+ide-db = { path = "../ide-db" }
+ide-completion = { path = "../ide-completion" }
+ide-diagnostics = { path = "../ide-diagnostics" }
+lang = { path = "../lang" }
+ide = { path = "../ide" }
+project-model = { path = "../project-model" }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_System_Diagnostics_Debug",
+    "Win32_System_Threading",
+] }
+
+[dev-dependencies]
+test-utils = { path = "../test-utils" }
+
+expect-test = "1.5.1"

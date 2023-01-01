@@ -1,0 +1,106 @@
+SOURCE_FILE@0..228
+  MODULE@0..10
+    MODULE_KW@0..6 "module"
+    WHITESPACE@6..7 " "
+    ERROR@7..10
+      INT_NUMBER@7..10 "0x1"
+  WHITESPACE@10..11 "\n"
+  MODULE@11..23
+    MODULE_KW@11..17 "module"
+    WHITESPACE@17..18 " "
+    VALUE_ADDRESS@18..21
+      INT_NUMBER@18..21 "0x1"
+    COLON_COLON@21..23 "::"
+  WHITESPACE@23..24 "\n"
+  MODULE@24..40
+    MODULE_KW@24..30 "module"
+    WHITESPACE@30..31 " "
+    VALUE_ADDRESS@31..34
+      INT_NUMBER@31..34 "0x1"
+    COLON_COLON@34..36 "::"
+    NAME@36..40
+      IDENT@36..40 "item"
+  WHITESPACE@40..41 "\n"
+  MODULE@41..57
+    MODULE_KW@41..47 "module"
+    WHITESPACE@47..48 " "
+    NAMED_ADDRESS@48..51
+      IDENT@48..51 "std"
+    COLON_COLON@51..53 "::"
+    NAME@53..57
+      IDENT@53..57 "item"
+  WHITESPACE@57..59 "\n\n"
+  MODULE@59..162
+    MODULE_KW@59..65 "module"
+    WHITESPACE@65..66 " "
+    VALUE_ADDRESS@66..69
+      INT_NUMBER@66..69 "0x1"
+    COLON_COLON@69..71 "::"
+    NAME@71..84
+      IDENT@71..84 "item_recovery"
+    WHITESPACE@84..85 " "
+    L_CURLY@85..86 "{"
+    WHITESPACE@86..91 "\n    "
+    ERROR@91..98
+      IDENT@91..98 "unknown"
+    WHITESPACE@98..103 "\n    "
+    ENUM@103..107
+      ENUM_KW@103..107 "enum"
+    WHITESPACE@107..112 "\n    "
+    FUN@112..115
+      FUN_KW@112..115 "fun"
+    WHITESPACE@115..120 "\n    "
+    STRUCT@120..126
+      STRUCT_KW@120..126 "struct"
+    WHITESPACE@126..131 "\n    "
+    ITEM_SPEC@131..135
+      SPEC_KW@131..135 "spec"
+    WHITESPACE@135..140 "\n    "
+    ITEM_SPEC@140..147
+      SPEC_KW@140..144 "spec"
+      WHITESPACE@144..145 " "
+      BLOCK_EXPR@145..147
+        L_CURLY@145..146 "{"
+        R_CURLY@146..147 "}"
+    WHITESPACE@147..152 "\n    "
+    ITEM_SPEC@152..160
+      SPEC_KW@152..156 "spec"
+      WHITESPACE@156..157 " "
+      ITEM_SPEC_REF@157..160
+        NAME_REF@157..160
+          IDENT@157..160 "ref"
+    WHITESPACE@160..161 "\n"
+    R_CURLY@161..162 "}"
+  WHITESPACE@162..167 "\n    "
+  ERROR@167..174
+    IDENT@167..174 "unknown"
+  WHITESPACE@174..179 "\n    "
+  SCRIPT@179..185
+    SCRIPT_KW@179..185 "script"
+  WHITESPACE@185..190 "\n    "
+  MODULE_SPEC@190..194
+    SPEC_KW@190..194 "spec"
+  WHITESPACE@194..199 "\n    "
+  MODULE_SPEC@199..207
+    SPEC_KW@199..203 "spec"
+    WHITESPACE@203..204 " "
+    PATH@204..207
+      PATH_SEGMENT@204..207
+        NAME_REF@204..207
+          IDENT@204..207 "ref"
+  WHITESPACE@207..212 "\n    "
+  MODULE_SPEC@212..228
+    SPEC_KW@212..216 "spec"
+    WHITESPACE@216..217 " "
+    PATH@217..225
+      PATH@217..220
+        PATH_SEGMENT@217..220
+          PATH_ADDRESS@217..220
+            VALUE_ADDRESS@217..220
+              INT_NUMBER@217..220 "0x1"
+      COLON_COLON@220..222 "::"
+      PATH_SEGMENT@222..225
+        NAME_REF@222..225
+          IDENT@222..225 "ref"
+    WHITESPACE@225..228 "\n\n\n"
+    ERROR@228..228

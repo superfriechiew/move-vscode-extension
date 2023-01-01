@@ -1,0 +1,5 @@
+[package]
+name = "OtherMoveStdlib"
+
+[dependencies]
+MoveStdlib = { local = "../framework" }

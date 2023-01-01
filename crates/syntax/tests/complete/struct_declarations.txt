@@ -1,0 +1,217 @@
+SOURCE_FILE@0..377
+  MODULE@0..376
+    MODULE_KW@0..6 "module"
+    WHITESPACE@6..7 " "
+    VALUE_ADDRESS@7..10
+      INT_NUMBER@7..10 "0x1"
+    COLON_COLON@10..12 "::"
+    NAME@12..13
+      IDENT@12..13 "M"
+    WHITESPACE@13..14 " "
+    L_CURLY@14..15 "{"
+    WHITESPACE@15..20 "\n    "
+    STRUCT@20..71
+      STRUCT_KW@20..26 "struct"
+      WHITESPACE@26..27 " "
+      NAME@27..31
+        IDENT@27..31 "Coin"
+      TYPE_PARAM_LIST@31..68
+        L_ANGLE@31..32 "<"
+        TYPE_PARAM@32..48
+          PHANTOM_KW@32..39 "phantom"
+          WHITESPACE@39..40 " "
+          NAME@40..48
+            IDENT@40..48 "CoinType"
+        COMMA@48..49 ","
+        WHITESPACE@49..50 " "
+        TYPE_PARAM@50..67
+          PHANTOM_KW@50..57 "phantom"
+          WHITESPACE@57..58 " "
+          NAME@58..67
+            IDENT@58..67 "CoinType2"
+        R_ANGLE@67..68 ">"
+      WHITESPACE@68..69 " "
+      NAMED_FIELD_LIST@69..71
+        L_CURLY@69..70 "{"
+        R_CURLY@70..71 "}"
+    WHITESPACE@71..77 "\n\n    "
+    STRUCT@77..175
+      STRUCT_KW@77..83 "struct"
+      WHITESPACE@83..84 " "
+      NAME@84..99
+        IDENT@84..99 "ValidatorConfig"
+      TYPE_PARAM_LIST@99..102
+        L_ANGLE@99..100 "<"
+        TYPE_PARAM@100..101
+          NAME@100..101
+            IDENT@100..101 "T"
+        R_ANGLE@101..102 ">"
+      WHITESPACE@102..103 " "
+      ABILITY_LIST@103..124
+        HAS_KW@103..106 "has"
+        WHITESPACE@106..107 " "
+        ABILITY@107..112
+          IDENT@107..112 "store"
+        COMMA@112..113 ","
+        WHITESPACE@113..114 " "
+        ABILITY@114..118
+          IDENT@114..118 "drop"
+        COMMA@118..119 ","
+        WHITESPACE@119..120 " "
+        ABILITY@120..124
+          IDENT@120..124 "copy"
+      WHITESPACE@124..125 " "
+      NAMED_FIELD_LIST@125..175
+        L_CURLY@125..126 "{"
+        WHITESPACE@126..135 "\n        "
+        NAMED_FIELD@135..143
+          NAME@135..139
+            IDENT@135..139 "val1"
+          COLON@139..140 ":"
+          WHITESPACE@140..141 " "
+          PATH_TYPE@141..143
+            PATH@141..143
+              PATH_SEGMENT@141..143
+                NAME_REF@141..143
+                  IDENT@141..143 "u8"
+        COMMA@143..144 ","
+        WHITESPACE@144..153 "\n        "
+        NAMED_FIELD@153..168
+          NAME@153..157
+            IDENT@153..157 "val2"
+          COLON@157..158 ":"
+          WHITESPACE@158..159 " "
+          PATH_TYPE@159..168
+            PATH@159..168
+              PATH_SEGMENT@159..168
+                NAME_REF@159..165
+                  IDENT@159..165 "vector"
+                TYPE_ARG_LIST@165..168
+                  L_ANGLE@165..166 "<"
+                  TYPE_ARG@166..167
+                    PATH_TYPE@166..167
+                      PATH@166..167
+                        PATH_SEGMENT@166..167
+                          NAME_REF@166..167
+                            IDENT@166..167 "T"
+                  R_ANGLE@167..168 ">"
+        COMMA@168..169 ","
+        WHITESPACE@169..174 "\n    "
+        R_CURLY@174..175 "}"
+    WHITESPACE@175..181 "\n\n    "
+    STRUCT@181..374
+      STRUCT_KW@181..187 "struct"
+      WHITESPACE@187..188 " "
+      NAME@188..211
+        IDENT@188..211 "ResourceValidatorConfig"
+      TYPE_PARAM_LIST@211..236
+        L_ANGLE@211..212 "<"
+        TYPE_PARAM@212..219
+          NAME@212..213
+            IDENT@212..213 "T"
+          ABILITY_BOUND_LIST@213..219
+            COLON@213..214 ":"
+            WHITESPACE@214..215 " "
+            ABILITY@215..219
+              IDENT@215..219 "copy"
+        COMMA@219..220 ","
+        WHITESPACE@220..221 " "
+        TYPE_PARAM@221..235
+          NAME@221..222
+            IDENT@221..222 "U"
+          ABILITY_BOUND_LIST@222..235
+            COLON@222..223 ":"
+            WHITESPACE@223..224 " "
+            ABILITY@224..228
+              IDENT@224..228 "copy"
+            WHITESPACE@228..229 " "
+            PLUS@229..230 "+"
+            WHITESPACE@230..231 " "
+            ABILITY@231..235
+              IDENT@231..235 "drop"
+        R_ANGLE@235..236 ">"
+      WHITESPACE@236..237 " "
+      NAMED_FIELD_LIST@237..374
+        L_CURLY@237..238 "{"
+        WHITESPACE@238..247 "\n        "
+        NAMED_FIELD@247..255
+          NAME@247..251
+            IDENT@247..251 "val1"
+          COLON@251..252 ":"
+          WHITESPACE@252..253 " "
+          PATH_TYPE@253..255
+            PATH@253..255
+              PATH_SEGMENT@253..255
+                NAME_REF@253..255
+                  IDENT@253..255 "u8"
+        COMMA@255..256 ","
+        WHITESPACE@256..265 "\n        "
+        NAMED_FIELD@265..280
+          NAME@265..269
+            IDENT@265..269 "val2"
+          COLON@269..270 ":"
+          WHITESPACE@270..271 " "
+          PATH_TYPE@271..280
+            PATH@271..280
+              PATH_SEGMENT@271..280
+                NAME_REF@271..277
+                  IDENT@271..277 "vector"
+                TYPE_ARG_LIST@277..280
+                  L_ANGLE@277..278 "<"
+                  TYPE_ARG@278..279
+                    PATH_TYPE@278..279
+                      PATH@278..279
+                        PATH_SEGMENT@278..279
+                          NAME_REF@278..279
+                            IDENT@278..279 "T"
+                  R_ANGLE@279..280 ">"
+        COMMA@280..281 ","
+        WHITESPACE@281..290 "\n        "
+        NAMED_FIELD@290..323
+          NAME@290..306
+            IDENT@290..306 "operator_account"
+          COLON@306..307 ":"
+          WHITESPACE@307..308 " "
+          PATH_TYPE@308..323
+            PATH@308..323
+              PATH_SEGMENT@308..323
+                NAME_REF@308..314
+                  IDENT@308..314 "Option"
+                TYPE_ARG_LIST@314..323
+                  L_ANGLE@314..315 "<"
+                  TYPE_ARG@315..322
+                    PATH_TYPE@315..322
+                      PATH@315..322
+                        PATH_SEGMENT@315..322
+                          NAME_REF@315..322
+                            IDENT@315..322 "address"
+                  R_ANGLE@322..323 ">"
+        COMMA@323..324 ","
+        WHITESPACE@324..333 "\n        "
+        NAMED_FIELD@333..367
+          NAME@333..350
+            IDENT@333..350 "operator_account2"
+          COLON@350..351 ":"
+          WHITESPACE@351..352 " "
+          PATH_TYPE@352..367
+            PATH@352..367
+              PATH_SEGMENT@352..367
+                NAME_REF@352..358
+                  IDENT@352..358 "Option"
+                TYPE_ARG_LIST@358..367
+                  L_ANGLE@358..359 "<"
+                  TYPE_ARG@359..366
+                    REF_TYPE@359..366
+                      AMP@359..360 "&"
+                      PATH_TYPE@360..366
+                        PATH@360..366
+                          PATH_SEGMENT@360..366
+                            NAME_REF@360..366
+                              IDENT@360..366 "signer"
+                  R_ANGLE@366..367 ">"
+        COMMA@367..368 ","
+        WHITESPACE@368..373 "\n    "
+        R_CURLY@373..374 "}"
+    WHITESPACE@374..375 "\n"
+    R_CURLY@375..376 "}"
+  WHITESPACE@376..377 "\n"

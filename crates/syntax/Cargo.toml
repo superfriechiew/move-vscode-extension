@@ -1,0 +1,30 @@
+[package]
+name = "syntax"
+version = "0.1.0"
+edition.workspace = true
+
+[[test]]
+name = "parsing_test"
+harness = false
+
+[dependencies]
+drop_bomb = "0.1.5"
+regex = "1.11.1"
+unicode-segmentation = "1.12.0"
+
+line-index.workspace = true
+tracing = { workspace = true }
+rowan = { workspace = true }
+itertools = { workspace = true }
+
+stdx = { workspace = true }
+vfs = { workspace = true }
+
+[dev-dependencies]
+datatest-stable = "0.3.2"
+pretty_assertions = "1.4.1"
+
+rand = "0.10.1"
+
+stdext = { path = "../stdext" }
+test-utils = { path = "../test-utils" }
